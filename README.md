@@ -221,7 +221,7 @@ function openPage() {
   <div class="box">
     <h1>If you’re my Ellie</h1>
     <p>
-      If you’re my Ellie, then you already know I don’t say things perfectly, but I always mean the way I care about you, and even when things go wrong between us, it doesn’t change that you’re still the part that makes everything feel worth it.
+      If you’re my Ellie, then you already know I don’t say things perfectly, but I always mean the way I care about you, and even when things go wrong between us, it doesn’t change that you’re still the part that makes everything feel worth it I don't want to be bad and I love you.
     </p>
   </div>
 </div>
